@@ -68,7 +68,7 @@ public class App {
     }
 
     public void showForm(boolean isEdit) {
-        JDialog dialog = new JDialog(frame, isEdit ? "Update Data" : "Tambah Data", true);
+        JDialog dialog = new JDialog(frame, isEdit ? "Edit Data" : "Tambah Data", true);
         dialog.setSize(360, 420);
         dialog.setLocationRelativeTo(frame);
 
